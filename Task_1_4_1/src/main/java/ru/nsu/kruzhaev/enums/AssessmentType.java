@@ -1,5 +1,8 @@
 package ru.nsu.kruzhaev.enums;
 
+/**
+ * Типы контрольных точек.
+ */
 public enum AssessmentType {
         ASSIGNMENT, // Задание
         CONTROL_WORK, // Контрольная

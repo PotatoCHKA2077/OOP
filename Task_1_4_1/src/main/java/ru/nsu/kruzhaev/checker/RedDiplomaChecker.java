@@ -1,15 +1,22 @@
 package ru.nsu.kruzhaev.checker;
 
+import java.util.List;
+import java.util.Optional;
 import ru.nsu.kruzhaev.enums.AssessmentType;
 import ru.nsu.kruzhaev.enums.Grade;
 import ru.nsu.kruzhaev.model.AssessmentRecord;
 import ru.nsu.kruzhaev.model.Discipline;
 import ru.nsu.kruzhaev.model.Student;
 
-import java.util.List;
-import java.util.Optional;
-
+/**
+ * Класс проверяющий возможность получить красный диплом.
+ */
 public class RedDiplomaChecker {
+    /**
+     * Проверяет, получит ли студент красный диплом.
+     * @param student студент.
+     * @return получит ли студент красный диплом.
+     */
     public boolean hasRedDiploma(Student student) {
         if (student == null) {
             throw new NullPointerException();
@@ -49,6 +56,11 @@ public class RedDiplomaChecker {
         return hasExcellentThesis(student);
     }
 
+    /**
+     * Проверяет наличие троек за экзамены.
+     * @param student студент.
+     * @return наличие троек за экзамены.
+     */
     private boolean hasSatisfactoryExamOrCredit(Student student) {
         for (AssessmentRecord record :
                 student.getGradeBook().getAllAssessmentRecords()) {
@@ -68,6 +80,11 @@ public class RedDiplomaChecker {
         return false;
     }
 
+    /**
+     * Проверяет ВКР на 5.
+     * @param student студент.
+     * @return ВКР на 5.
+     */
     private boolean hasExcellentThesis(Student student) {
         for (AssessmentRecord record :
                 student.getGradeBook().getAllAssessmentRecords()) {
@@ -82,6 +99,11 @@ public class RedDiplomaChecker {
         return false;
     }
 
+    /**
+     * Проверяет возможность получить красный диплом.
+     * @param student студент.
+     * @return возможность получить красный диплом.
+     */
     public boolean canGetRedDiploma(Student student) {
         if (student == null) {
             throw new NullPointerException();
@@ -116,6 +138,11 @@ public class RedDiplomaChecker {
         return canGetExcellentThesis(student);
     }
 
+    /**
+     * Проверяет возможность ВКР на 5.
+     * @param student студент.
+     * @return возможность ВКР на 5.
+     */
     private boolean canGetExcellentThesis(Student student) {
         for (AssessmentRecord record :
                 student.getGradeBook().getAllAssessmentRecords()) {

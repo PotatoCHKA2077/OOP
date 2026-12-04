@@ -1,25 +1,22 @@
-
 package ru.nsu.kruzhaev.checker;
 
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.util.List;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-
 import ru.nsu.kruzhaev.enums.AssessmentType;
+import ru.nsu.kruzhaev.enums.EducationForm;
 import ru.nsu.kruzhaev.enums.Grade;
 import ru.nsu.kruzhaev.enums.PassStatus;
 import ru.nsu.kruzhaev.enums.SemesterStatus;
-import ru.nsu.kruzhaev.enums.EducationForm;
 import ru.nsu.kruzhaev.model.AssessmentRecord;
 import ru.nsu.kruzhaev.model.Discipline;
 import ru.nsu.kruzhaev.model.GradeBook;
 import ru.nsu.kruzhaev.model.Semester;
 import ru.nsu.kruzhaev.model.Student;
-
-import java.util.List;
-
-import static org.junit.jupiter.api.Assertions.assertFalse;
-import static org.junit.jupiter.api.Assertions.assertThrows;
-import static org.junit.jupiter.api.Assertions.assertTrue;
 
 class ScholarshipCheckerTest {
 

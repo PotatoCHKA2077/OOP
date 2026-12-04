@@ -1,16 +1,17 @@
 package ru.nsu.kruzhaev.checker;
 
-import ru.nsu.kruzhaev.enums.AssessmentType;
-import ru.nsu.kruzhaev.enums.EducationForm;
-import ru.nsu.kruzhaev.enums.Grade;
-import ru.nsu.kruzhaev.enums.SemesterStatus;
-import ru.nsu.kruzhaev.model.*;
-
-import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Optional;
 import java.util.stream.Stream;
+import ru.nsu.kruzhaev.enums.AssessmentType;
+import ru.nsu.kruzhaev.enums.EducationForm;
+import ru.nsu.kruzhaev.enums.Grade;
+import ru.nsu.kruzhaev.enums.SemesterStatus;
+import ru.nsu.kruzhaev.model.AssessmentRecord;
+import ru.nsu.kruzhaev.model.Discipline;
+import ru.nsu.kruzhaev.model.Semester;
+import ru.nsu.kruzhaev.model.Student;
 
 public class BudgetTransferChecker {
     public boolean canTransfer(Student student) {

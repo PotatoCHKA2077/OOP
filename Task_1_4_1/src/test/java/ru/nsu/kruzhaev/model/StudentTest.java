@@ -1,23 +1,20 @@
-
 package ru.nsu.kruzhaev.model;
-
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-
-import ru.nsu.kruzhaev.enums.AssessmentType;
-import ru.nsu.kruzhaev.enums.Grade;
-import ru.nsu.kruzhaev.enums.SemesterStatus;
-import ru.nsu.kruzhaev.enums.EducationForm;
-import ru.nsu.kruzhaev.calculator.AverageGradeCalculator;
-import ru.nsu.kruzhaev.checker.BudgetTransferChecker;
-import ru.nsu.kruzhaev.checker.RedDiplomaChecker;
-import ru.nsu.kruzhaev.checker.ScholarshipChecker;
-
-import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.util.List;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import ru.nsu.kruzhaev.calculator.AverageGradeCalculator;
+import ru.nsu.kruzhaev.checker.BudgetTransferChecker;
+import ru.nsu.kruzhaev.checker.RedDiplomaChecker;
+import ru.nsu.kruzhaev.checker.ScholarshipChecker;
+import ru.nsu.kruzhaev.enums.AssessmentType;
+import ru.nsu.kruzhaev.enums.EducationForm;
+import ru.nsu.kruzhaev.enums.Grade;
+import ru.nsu.kruzhaev.enums.SemesterStatus;
 
 class StudentTest {
 

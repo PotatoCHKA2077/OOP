@@ -1,5 +1,8 @@
 package ru.nsu.kruzhaev.enums;
 
+/**
+ * Виды оценок.
+ */
 public enum Grade {
     EXCELLENT(5),
     GOOD(4),

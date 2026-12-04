@@ -1,6 +1,6 @@
-
 package ru.nsu.kruzhaev.checker;
 
+import java.util.List;
 import ru.nsu.kruzhaev.enums.AssessmentType;
 import ru.nsu.kruzhaev.enums.Grade;
 import ru.nsu.kruzhaev.enums.PassStatus;
@@ -10,10 +10,16 @@ import ru.nsu.kruzhaev.model.Discipline;
 import ru.nsu.kruzhaev.model.Semester;
 import ru.nsu.kruzhaev.model.Student;
 
-import java.util.List;
-
+/**
+ * Класс проверяющий возможность получения повышенной стипендии.
+ */
 public class ScholarshipChecker {
 
+    /**
+     * Проверяет возможность получения повышенной стипендии.
+     * @param student студент.
+     * @return возможность получения повышенной стипендии.
+     */
     public boolean canGetScholarship(Student student) {
         if (student == null) {
             throw new NullPointerException();
@@ -34,6 +40,12 @@ public class ScholarshipChecker {
                 && !hasRetakes(completedSemesters);
     }
 
+
+    /**
+     * Проверяет наличие троек в семестрах.
+     * @param semesters студент.
+     * @return есть ли тройки.
+     */
     private boolean hasSatisfactoryGrades(List<Semester> semesters) {
         for (Semester semester : semesters) {
             for (Discipline discipline : semester.getDisciplines()) {
@@ -49,6 +61,11 @@ public class ScholarshipChecker {
         return false;
     }
 
+    /**
+     * Проверяет наличие задолженностей.
+     * @param semesters студент.
+     * @return есть ли задолженности.
+     */
     private boolean hasAcademicDebt(List<Semester> semesters) {
         for (Semester semester : semesters) {
             for (Discipline discipline : semester.getDisciplines()) {
@@ -69,6 +86,11 @@ public class ScholarshipChecker {
         return false;
     }
 
+    /**
+     * Проверяет наличие нескольких попыток сдачи.
+     * @param semesters студент.
+     * @return есть попытки.
+     */
     private boolean hasRetakes(List<Semester> semesters) {
         for (Semester semester : semesters) {
             for (Discipline discipline : semester.getDisciplines()) {

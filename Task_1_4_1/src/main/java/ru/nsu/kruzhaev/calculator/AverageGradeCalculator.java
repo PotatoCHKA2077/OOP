@@ -1,13 +1,20 @@
 package ru.nsu.kruzhaev.calculator;
 
-import ru.nsu.kruzhaev.enums.Grade;
+import java.util.Optional;
 import ru.nsu.kruzhaev.model.Discipline;
+import ru.nsu.kruzhaev.enums.Grade;
 import ru.nsu.kruzhaev.model.GradeBook;
 import ru.nsu.kruzhaev.model.Student;
 
-import java.util.Optional;
-
+/**
+ * Класс считающий среднюю оценку студента.
+ */
 public class AverageGradeCalculator {
+    /**
+     * Вычисляет среднюю оценку студента.
+     * @param student студент.
+     * @return средняя оценка.
+     */
     public double calculate(Student student) {
         if (student == null) {
             throw new NullPointerException();
