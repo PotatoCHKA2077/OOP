@@ -1,1 +1,1 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"ru.nsu.kruzhaev"},{"l":"ru.nsu.kruzhaev.calculator"},{"l":"ru.nsu.kruzhaev.checker"},{"l":"ru.nsu.kruzhaev.enums"},{"l":"ru.nsu.kruzhaev.model"},{"l":"ru.nsu.kruzhaev.result"}];updateSearchResults();
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"ru.nsu.kruzhaev.calculator"},{"l":"ru.nsu.kruzhaev.checker"},{"l":"ru.nsu.kruzhaev.enums"},{"l":"ru.nsu.kruzhaev.model"},{"l":"ru.nsu.kruzhaev.result"}];updateSearchResults();

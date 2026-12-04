@@ -68,7 +68,6 @@ loadScripts(document, 'script');</script>
 <li><a href="#getAllDisciplines()" tabindex="0">getAllDisciplines()</a></li>
 <li><a href="#getAllAssessmentRecords()" tabindex="0">getAllAssessmentRecords()</a></li>
 <li><a href="#getAllFinalGrades()" tabindex="0">getAllFinalGrades()</a></li>
-<li><a href="#findSemester(int)" tabindex="0">findSemester(int)</a></li>
 </ol>
 </li>
 </ol>
@@ -86,6 +85,7 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">GradeBook</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
+<div class="block">Класс зачетной книжки.</div>
 </div>
 </section>
 <section class="summary">
@@ -99,7 +99,9 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-first">Constructor</div>
 <div class="table-header col-last">Description</div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">GradeBook</a>()</code></div>
-<div class="col-last even-row-color">&nbsp;</div>
+<div class="col-last even-row-color">
+<div class="block">Конструктор.</div>
+</div>
 </div>
 </section>
 </li>
@@ -116,25 +118,34 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#addSemester(ru.nsu.kruzhaev.model.Semester)" class="member-name-link">addSemester</a><wbr>(<a href="Semester.html" title="class in ru.nsu.kruzhaev.model">Semester</a>&nbsp;semester)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Semester.html" title="class in ru.nsu.kruzhaev.model">Semester</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#findSemester(int)" class="member-name-link">findSemester</a><wbr>(int&nbsp;number)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="AssessmentRecord.html" title="class in ru.nsu.kruzhaev.model">AssessmentRecord</a>&gt;</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getAllAssessmentRecords()" class="member-name-link">getAllAssessmentRecords</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="Discipline.html" title="class in ru.nsu.kruzhaev.model">Discipline</a>&gt;</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getAllDisciplines()" class="member-name-link">getAllDisciplines</a>()</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="../enums/Grade.html" title="enum class in ru.nsu.kruzhaev.enums">Grade</a>&gt;</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getAllFinalGrades()" class="member-name-link">getAllFinalGrades</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Semester.html" title="class in ru.nsu.kruzhaev.model">Semester</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getSemester(int)" class="member-name-link">getSemester</a><wbr>(int&nbsp;number)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="Semester.html" title="class in ru.nsu.kruzhaev.model">Semester</a>&gt;</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getSemesters()" class="member-name-link">getSemesters</a>()</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Добавляет семестр.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="AssessmentRecord.html" title="class in ru.nsu.kruzhaev.model">AssessmentRecord</a>&gt;</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getAllAssessmentRecords()" class="member-name-link">getAllAssessmentRecords</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Возвращает список всех контрольных точек.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="Discipline.html" title="class in ru.nsu.kruzhaev.model">Discipline</a>&gt;</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getAllDisciplines()" class="member-name-link">getAllDisciplines</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Возвращает список дисциплин.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="../enums/Grade.html" title="enum class in ru.nsu.kruzhaev.enums">Grade</a>&gt;</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getAllFinalGrades()" class="member-name-link">getAllFinalGrades</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Возвращает список итоговых оценок.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="Semester.html" title="class in ru.nsu.kruzhaev.model">Semester</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getSemester(int)" class="member-name-link">getSemester</a><wbr>(int&nbsp;number)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Возвращает объект семестра по его номеру.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="Semester.html" title="class in ru.nsu.kruzhaev.model">Semester</a>&gt;</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getSemesters()" class="member-name-link">getSemesters</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Возвращает список семестров.</div>
+</div>
 </div>
 </div>
 </div>
@@ -157,6 +168,7 @@ loadScripts(document, 'script');</script>
 <h3>GradeBook</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">GradeBook</span>()</div>
+<div class="block">Конструктор.</div>
 </div>
 </section>
 </li>
@@ -173,6 +185,11 @@ loadScripts(document, 'script');</script>
 <h3>getSemesters</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="Semester.html" title="class in ru.nsu.kruzhaev.model">Semester</a>&gt;</span>&nbsp;<span class="element-name">getSemesters</span>()</div>
+<div class="block">Возвращает список семестров.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>список семестров.</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -181,6 +198,11 @@ loadScripts(document, 'script');</script>
 <h3>addSemester</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">addSemester</span><wbr><span class="parameters">(<a href="Semester.html" title="class in ru.nsu.kruzhaev.model">Semester</a>&nbsp;semester)</span></div>
+<div class="block">Добавляет семестр.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>semester</code> - семестр.</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -189,6 +211,13 @@ loadScripts(document, 'script');</script>
 <h3>getSemester</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Semester.html" title="class in ru.nsu.kruzhaev.model">Semester</a></span>&nbsp;<span class="element-name">getSemester</span><wbr><span class="parameters">(int&nbsp;number)</span></div>
+<div class="block">Возвращает объект семестра по его номеру.</div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>number</code> - номер семестра.</dd>
+<dt>Returns:</dt>
+<dd>объект семестра.</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -197,6 +226,11 @@ loadScripts(document, 'script');</script>
 <h3>getAllDisciplines</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="Discipline.html" title="class in ru.nsu.kruzhaev.model">Discipline</a>&gt;</span>&nbsp;<span class="element-name">getAllDisciplines</span>()</div>
+<div class="block">Возвращает список дисциплин.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>список дисциплин.</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -205,6 +239,11 @@ loadScripts(document, 'script');</script>
 <h3>getAllAssessmentRecords</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="AssessmentRecord.html" title="class in ru.nsu.kruzhaev.model">AssessmentRecord</a>&gt;</span>&nbsp;<span class="element-name">getAllAssessmentRecords</span>()</div>
+<div class="block">Возвращает список всех контрольных точек.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>список всех контрольных точек.</dd>
+</dl>
 </div>
 </section>
 </li>
@@ -213,14 +252,11 @@ loadScripts(document, 'script');</script>
 <h3>getAllFinalGrades</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="../enums/Grade.html" title="enum class in ru.nsu.kruzhaev.enums">Grade</a>&gt;</span>&nbsp;<span class="element-name">getAllFinalGrades</span>()</div>
-</div>
-</section>
-</li>
-<li>
-<section class="detail" id="findSemester(int)">
-<h3>findSemester</h3>
-<div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="Semester.html" title="class in ru.nsu.kruzhaev.model">Semester</a></span>&nbsp;<span class="element-name">findSemester</span><wbr><span class="parameters">(int&nbsp;number)</span></div>
+<div class="block">Возвращает список итоговых оценок.</div>
+<dl class="notes">
+<dt>Returns:</dt>
+<dd>список итоговых оценок.</dd>
+</dl>
 </div>
 </section>
 </li>
