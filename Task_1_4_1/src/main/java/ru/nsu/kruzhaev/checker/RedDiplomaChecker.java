@@ -14,6 +14,7 @@ import ru.nsu.kruzhaev.model.Student;
 public class RedDiplomaChecker {
     /**
      * Проверяет, получит ли студент красный диплом.
+     *
      * @param student студент.
      * @return получит ли студент красный диплом.
      */
@@ -58,6 +59,7 @@ public class RedDiplomaChecker {
 
     /**
      * Проверяет наличие троек за экзамены.
+     *
      * @param student студент.
      * @return наличие троек за экзамены.
      */
@@ -82,6 +84,7 @@ public class RedDiplomaChecker {
 
     /**
      * Проверяет ВКР на 5.
+     *
      * @param student студент.
      * @return ВКР на 5.
      */
@@ -101,6 +104,7 @@ public class RedDiplomaChecker {
 
     /**
      * Проверяет возможность получить красный диплом.
+     *
      * @param student студент.
      * @return возможность получить красный диплом.
      */
@@ -140,6 +144,7 @@ public class RedDiplomaChecker {
 
     /**
      * Проверяет возможность ВКР на 5.
+     *
      * @param student студент.
      * @return возможность ВКР на 5.
      */

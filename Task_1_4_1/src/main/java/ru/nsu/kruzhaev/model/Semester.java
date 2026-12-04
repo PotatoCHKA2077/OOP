@@ -72,6 +72,7 @@ public class Semester {
 
     /**
      * Добавляет дисциплину.
+     *
      * @param discipline дисциплина.
      */
     public void addDiscipline(Discipline discipline) {

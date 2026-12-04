@@ -17,6 +17,7 @@ public class ScholarshipChecker {
 
     /**
      * Проверяет возможность получения повышенной стипендии.
+     *
      * @param student студент.
      * @return возможность получения повышенной стипендии.
      */
@@ -43,6 +44,7 @@ public class ScholarshipChecker {
 
     /**
      * Проверяет наличие троек в семестрах.
+     *
      * @param semesters студент.
      * @return есть ли тройки.
      */
@@ -63,6 +65,7 @@ public class ScholarshipChecker {
 
     /**
      * Проверяет наличие задолженностей.
+     *
      * @param semesters студент.
      * @return есть ли задолженности.
      */
@@ -88,6 +91,7 @@ public class ScholarshipChecker {
 
     /**
      * Проверяет наличие нескольких попыток сдачи.
+     *
      * @param semesters студент.
      * @return есть попытки.
      */

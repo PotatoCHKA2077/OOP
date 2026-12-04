@@ -87,6 +87,7 @@ public class AssessmentRecord {
 
     /**
      * Изменяет статус зачета, используется только для зачета.
+     *
      * @param passStatus Новый статус зачета.
      */
     public void setPassStatus(PassStatus passStatus) {

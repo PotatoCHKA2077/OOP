@@ -85,6 +85,7 @@ public class Discipline {
 
     /**
      * Меняет итоговую оценку.
+     *
      * @param finalGrade итоговая оценка.
      */
     public void setFinalGrade(Grade finalGrade) {

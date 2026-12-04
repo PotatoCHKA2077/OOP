@@ -81,6 +81,7 @@ public class Student {
 
     /**
      * Меняет номер текущего семестра.
+     *
      * @param currentSemester номер текущего семестра.
      */
     public void setCurrentSemester(int currentSemester) {
@@ -89,6 +90,7 @@ public class Student {
 
     /**
      * Меняет форму обучения.
+     *
      * @param educationForm форма обучения.
      */
     public void setEducationForm(EducationForm educationForm) {

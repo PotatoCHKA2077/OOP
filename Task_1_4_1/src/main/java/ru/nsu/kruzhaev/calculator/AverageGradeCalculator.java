@@ -12,6 +12,7 @@ import ru.nsu.kruzhaev.model.Student;
 public class AverageGradeCalculator {
     /**
      * Вычисляет среднюю оценку студента.
+     *
      * @param student студент.
      * @return средняя оценка.
      */
