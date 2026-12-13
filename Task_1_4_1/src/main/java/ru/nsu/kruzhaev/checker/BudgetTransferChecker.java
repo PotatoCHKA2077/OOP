@@ -61,7 +61,8 @@ public class BudgetTransferChecker {
                     Optional<Grade> finalGrade = record.getFinalGrade();
 
                     if (finalGrade.isEmpty()
-                            || finalGrade.get() == Grade.SATISFACTORY) {
+                            || finalGrade.get() == Grade.SATISFACTORY
+                            || finalGrade.get() == Grade.UNSATISFACTORY) {
                         return false;
                     }
                 }
