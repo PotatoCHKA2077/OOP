@@ -45,12 +45,7 @@ class CodeBlockTest {
     void shouldUseLongerFenceWhenCodeContainsBackticks() {
         CodeBlock block = new CodeBlock("value = ```code```;", "text");
 
-        assertEquals(
-                "````text\n" +
-                        "value = ```code```;\n" +
-                        "````",
-                block.toMarkdown()
-        );
+        assertEquals("````text\n value = ```code```;\n````", block.toMarkdown());
     }
 
     @Test

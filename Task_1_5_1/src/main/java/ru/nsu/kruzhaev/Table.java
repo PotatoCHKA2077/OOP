@@ -8,6 +8,9 @@ import java.util.Objects;
  * Таблица.
  */
 public class Table extends Element {
+    /**
+     * Виды выравнивания.
+     */
     public enum Alignment {
         LEFT,
         CENTER,
@@ -280,8 +283,7 @@ public class Table extends Element {
             for (List<Element> row : rows) {
                 if (row.size() != headers.size()) {
                     throw new IllegalStateException(
-                            "Количество ячеек не совпадает " +
-                                    "с количеством столбцов"
+                            "Количество ячеек не совпадает с количеством столбцов"
                     );
                 }
             }
@@ -289,17 +291,13 @@ public class Table extends Element {
             // Если выравнивание не задано, используем LEFT
             if (alignments.isEmpty()) {
                 alignments = new ArrayList<>(
-                        java.util.Collections.nCopies(
-                                headers.size(),
-                                Alignment.LEFT
-                        )
+                        java.util.Collections.nCopies(headers.size(), Alignment.LEFT)
                 );
             }
 
             if (alignments.size() != headers.size()) {
                 throw new IllegalStateException(
-                        "Количество выравниваний не совпадает " +
-                                "с количеством столбцов"
+                        "Количество выравниваний не совпадает с количеством столбцов"
                 );
             }
 

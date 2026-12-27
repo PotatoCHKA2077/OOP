@@ -8,6 +8,9 @@ import java.util.Objects;
  * Markdown-список, содержащий другие элементы.
  */
 public class ListElement extends Element {
+    /**
+     * Типы списков.
+     */
     public enum ListType {
         ORDERED,
         UNORDERED

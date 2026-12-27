@@ -11,6 +11,7 @@ public class Text extends Element {
 
     /**
      * Конструктор класса.
+     *
      * @param content содержимое текста.
      */
     public Text(String content) {
@@ -19,6 +20,7 @@ public class Text extends Element {
 
     /**
      * Возвращает содержимое текста.
+     *
      * @return содержимое текста.
      */
     public String getContent() {
@@ -46,6 +48,7 @@ public class Text extends Element {
         Text text = (Text) other;
         return content.equals(text.content);
     }
+
     /**
      * Возвращает хеш код содержимого элемента.
      *

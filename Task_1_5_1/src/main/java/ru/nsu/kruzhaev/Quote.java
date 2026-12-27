@@ -64,6 +64,7 @@ public class Quote extends Element {
     protected boolean contentEquals(Element other) {
         return elements.equals(((Quote) other).elements);
     }
+
     /**
      * Возвращает хеш код элементов.
      *

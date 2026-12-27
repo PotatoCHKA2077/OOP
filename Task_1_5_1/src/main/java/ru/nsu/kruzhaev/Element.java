@@ -30,6 +30,7 @@ public abstract class Element {
 
     /**
      * Сравнивает два объекта.
+     *
      * @param obj объект для сравнения.
      * @return результат сравнения.
      */
@@ -58,6 +59,7 @@ public abstract class Element {
 
     /**
      * Возвращает строковое представление объекта.
+     *
      * @return строковое представление объекта.
      */
     @Override

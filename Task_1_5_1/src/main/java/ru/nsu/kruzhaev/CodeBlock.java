@@ -47,10 +47,7 @@ public class CodeBlock extends Element {
 
         String fence = "`".repeat(Math.max(3, maxBackticks + 1));
 
-        return fence + language + "\n"
-                + code
-                + (code.endsWith("\n") ? "" : "\n")
-                + fence;
+        return fence + language + "\n" + code + (code.endsWith("\n") ? "" : "\n") + fence;
     }
 
     /**

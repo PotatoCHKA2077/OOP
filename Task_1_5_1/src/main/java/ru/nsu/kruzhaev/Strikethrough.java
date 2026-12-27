@@ -6,6 +6,7 @@ package ru.nsu.kruzhaev;
 public class Strikethrough extends Text {
     /**
      * Конструктор класса.
+     *
      * @param content содержимое текста.
      */
     public Strikethrough(String content) {
@@ -14,6 +15,8 @@ public class Strikethrough extends Text {
 
     /**
      * Преобразует текст в зачёркнутое начертание Markdown.
+     *
+     * @return зачёркнутое начертание Markdown.
      */
     @Override
     public String toMarkdown() {

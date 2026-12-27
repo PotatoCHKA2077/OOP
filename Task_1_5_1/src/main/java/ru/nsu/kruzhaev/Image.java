@@ -12,6 +12,7 @@ public class Image extends Element {
 
     /**
      * Конструктор класса.
+     *
      * @param altText альтернативный текст.
      * @param url ссылка на изображение.
      */

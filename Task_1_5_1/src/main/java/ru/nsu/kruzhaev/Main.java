@@ -1,8 +1,13 @@
 package ru.nsu.kruzhaev;
 
+/**
+ * Main.
+ */
 public class Main {
-
-    public static void main(String[] args) {
+    /**
+     * main
+     */
+    public static void main() {
 
         Table table = new Table.Builder()
                 .withHeaders("Название", "Описание", "Статус")
@@ -55,6 +60,6 @@ public class Main {
 
         System.out.println(
                 first.hashCode() == second.hashCode()
-        ); // true // true
+        ); // true
     }
 }

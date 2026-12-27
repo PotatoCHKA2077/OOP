@@ -12,6 +12,7 @@ public class Link extends Element {
 
     /**
      * Конструктор класса.
+     *
      * @param text Текст для обозначения ссылки.
      * @param url ссылка.
      */
@@ -22,6 +23,7 @@ public class Link extends Element {
 
     /**
      * Возвращает текст ссылки.
+     *
      * @return текст ссылки.
      */
     public String getText() {

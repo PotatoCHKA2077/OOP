@@ -6,6 +6,7 @@ package ru.nsu.kruzhaev;
 public class Italic extends Text {
     /**
      * Конструктор класса.
+     *
      * @param content содержимое текста.
      */
     public Italic(String content) {
@@ -14,6 +15,8 @@ public class Italic extends Text {
 
     /**
      * Преобразует текст в курсивное начертание Markdown.
+     *
+     * @return курсивное начертание Markdown.
      */
     @Override
     public String toMarkdown() {
